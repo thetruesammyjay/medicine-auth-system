@@ -1,0 +1,72 @@
+## Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+## Virtual environments
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+
+## FastAPI / uv / packaging
+.python-version
+uv.lock
+*.log
+logs/
+
+## Environment files
+.env
+.env.*
+!.env.example
+!.env.template
+
+## Database / migrations artifacts
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+alembic/versions/*.pyc
+
+## Frontend / Node
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+## IDE / editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+## OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+## Temp / cache
+.cache/
+tmp/
+temp/
+
+## Project-specific runtime artifacts
+apps/api/.venv/
+apps/api/.pytest_cache/
+apps/api/.mypy_cache/
+apps/api/.ruff_cache/
+apps/api/__pycache__/
+

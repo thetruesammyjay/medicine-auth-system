@@ -1,0 +1,18 @@
+[project]
+name = "medicine-auth-api"
+version = "0.1.0"
+description = "FastAPI backend for checking NAFDAC registered medicines"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "sqlalchemy",
+    "alembic",
+    "asyncpg",
+    "upstash-redis",
+    "httpx",
+    "beautifulsoup4",
+    "apscheduler",
+    "pydantic-settings"
+]
